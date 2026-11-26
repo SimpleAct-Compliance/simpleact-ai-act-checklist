@@ -11,7 +11,7 @@ Ein Prüfpunkt gilt als geprüft, wenn alle fünf vorliegen:
 | 1 | **Gegenstand** benannt: welcher Einsatzzweck, welche Version | „das System" |
 | 2 | **Feststellung**, nicht Absicht: der Zustand ist erreicht | „ist geplant", „wird umgesetzt" |
 | 3 | **Nachweis** benannt, mit Fundort | „liegt vor" |
-| 4 | **Person**, die festgestellt hat — nicht die, die umgesetzt hat | „geprüft durch Compliance" |
+| 4 | **Person**, die festgestellt hat – nicht die, die umgesetzt hat | „geprüft durch Compliance" |
 | 5 | **Datum** | kein Datum |
 
 Bedingung 2 und 4 sind die, die am häufigsten fehlen, und sie fehlen aus unterschiedlichen Gründen: Absichten werden gutgläubig als Erfüllung notiert, und die Trennung von Umsetzung und Prüfung scheitert an Personalmangel.
@@ -33,7 +33,7 @@ Die rechte Spalte ist nicht strenger als nötig. Sie ist das, wonach in einer Pr
 
 **Nicht die Person, die umgesetzt hat.** Das ist keine Misstrauensregel, sondern eine Wahrnehmungsfrage: Wer eine Maßnahme gebaut hat, sieht, was er gebaut hat, und nicht, was fehlt.
 
-In kleinen Organisationen ist die saubere Trennung nicht immer möglich. Dann gilt die abgeschwächte Form, und zwar ausdrücklich dokumentiert: Die Umsetzende prüft, und eine zweite Person — Leitung, Datenschutz, auch extern — sieht die Prüfung nach. Das ist weniger wert als eine echte Trennung und mehr als nichts. Was nicht geht, ist die Trennung zu behaupten.
+In kleinen Organisationen ist die saubere Trennung nicht immer möglich. Dann gilt die abgeschwächte Form, und zwar ausdrücklich dokumentiert: Die Umsetzende prüft, und eine zweite Person – Leitung, Datenschutz, auch extern – sieht die Prüfung nach. Das ist weniger wert als eine echte Trennung und mehr als nichts. Was nicht geht, ist die Trennung zu behaupten.
 
 ## Was ein Nachweis mindestens enthält
 
@@ -44,7 +44,7 @@ In kleinen Organisationen ist die saubere Trennung nicht immer möglich. Dann gi
 | **Fundort** | ein Nachweis, der nicht vorlegbar ist, ist keiner |
 | **Urheber** | für Rückfragen |
 
-Die Probe für den Fundort: Jemand, der nicht beteiligt war, fordert den Nachweis an. Dauert es länger als eine Stunde, liegt er nicht vor — er existiert nur.
+Die Probe für den Fundort: Jemand, der nicht beteiligt war, fordert den Nachweis an. Dauert es länger als eine Stunde, liegt er nicht vor – er existiert nur.
 
 ## Vier zulässige Ergebnisse je Punkt
 
@@ -59,7 +59,7 @@ Die letzten beiden werden unterschätzt. „Nicht anwendbar" ohne Begründung is
 
 ## Was eine Prüfung nicht leisten muss
 
-Sie muss nicht alles gleichzeitig feststellen. Eine Prüfung mit zwölf erfüllten Punkten und acht Befunden, die alle einen Namen und ein Datum tragen, ist ein brauchbarer Zustand. Eine Prüfung mit zwanzig Haken, von denen sechs Absichten sind, ist ein schlechterer — sie sieht nur besser aus.
+Sie muss nicht alles gleichzeitig feststellen. Eine Prüfung mit zwölf erfüllten Punkten und acht Befunden, die alle einen Namen und ein Datum tragen, ist ein brauchbarer Zustand. Eine Prüfung mit zwanzig Haken, von denen sechs Absichten sind, ist ein schlechterer – sie sieht nur besser aus.
 
 ## Die unbequemen Prüffragen
 
@@ -67,7 +67,7 @@ Fünf Fragen, die in Prüflisten selten stehen und die am meisten über den tats
 
 1. Wie viele Ausgaben wurden im letzten Monat tatsächlich geändert oder verworfen?
 2. Wie lange dauert es, einen bestimmten Nachweis vorzulegen?
-3. Welche Modellversion läuft gerade — und woher wissen wir das?
+3. Welche Modellversion läuft gerade – und woher wissen wir das?
 4. Wie ist der letzte Auslöser bekannt geworden?
 5. Wer prüft, und hat diese Person die Maßnahme selbst umgesetzt?
 

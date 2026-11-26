@@ -1,8 +1,8 @@
 # Klasse bestimmen
 
-Schritte 3 bis 5 der Prüfung. Hier steht, was in der Prüfliste als Punkt erscheint — nicht die vollständige Einstufungslehre, die liegt in der [Risikoeinstufung](https://github.com/SimpleAct-Compliance/simpleact-ai-risk-classification-eu).
+Schritte 3 bis 5 der Prüfung. Hier steht, was in der Prüfliste als Punkt erscheint – nicht die vollständige Einstufungslehre, die liegt in der [Risikoeinstufung](https://github.com/SimpleAct-Compliance/simpleact-ai-risk-classification-eu).
 
-## Schritt 3: Art. 5 — die zehn verbotenen Praktiken
+## Schritt 3: Art. 5 – die zehn verbotenen Praktiken
 
 Anwendbar seit **2.2.2025**. Alle zehn durchgehen, Ergebnis je Praktik festhalten.
 
@@ -16,12 +16,12 @@ Anwendbar seit **2.2.2025**. Alle zehn durchgehen, Ergebnis je Praktik festhalte
 | 6 | **Emotionserkennung am Arbeitsplatz und in Bildungseinrichtungen** | Gesprächsanalyse, Bewerbungsgespräche, Lernsoftware |
 | 7 | biometrische Kategorisierung zur Ableitung sensibler Merkmale | Analysefunktionen |
 | 8 | biometrische Echtzeit-Fernidentifizierung im öffentlichen Raum zu Strafverfolgungszwecken | Behörden, mit engen Ausnahmen |
-| 9 | **intime Darstellungen identifizierbarer Personen ohne Einwilligung** erzeugen oder manipulieren | Bildgeneratoren, „Nudify"-Funktionen — ab 2.12.2026 |
+| 9 | **intime Darstellungen identifizierbarer Personen ohne Einwilligung** erzeugen oder manipulieren | Bildgeneratoren, „Nudify"-Funktionen – ab 2.12.2026 |
 | 10 | **Darstellungen sexuellen Kindesmissbrauchs** erzeugen oder manipulieren | ab 2.12.2026 |
 
-**Nr. 9 und 10 sind neu** und gelten ab dem **2.12.2026**. Der Digital Omnibus (Verordnung (EU) 2026/1744) hat sie als Art. 5 Abs. 1 Buchst. ba und bb ergänzt — mit einem eigenen Anwendungsdatum, nicht ab Inkrafttreten. Für Anbieter greift das Verbot auch dann, wenn ein solches Ergebnis vernünftigerweise vorhersehbar und reproduzierbar ist und das System keine eingebauten Schutzmaßnahmen dagegen hat.
+**Nr. 9 und 10 sind neu** und gelten ab dem **2.12.2026**. Der Digital Omnibus (Verordnung (EU) 2026/1744) hat sie als Art. 5 Abs. 1 Buchst. ba und bb ergänzt – mit einem eigenen Anwendungsdatum, nicht ab Inkrafttreten. Für Anbieter greift das Verbot auch dann, wenn ein solches Ergebnis vernünftigerweise vorhersehbar und reproduzierbar ist und das System keine eingebauten Schutzmaßnahmen dagegen hat.
 
-**Die zwei, die in gekaufter Software vorkommen, sind 5 und 6.** Sie klingen weniger exotisch als die anderen und werden übersehen: Eine Funktion, die Kundengespräche oder Bewerbungsgespräche nach Stimmung auswertet, ist Emotionserkennung — und am Arbeitsplatz verboten, nicht reguliert.
+**Die zwei, die in gekaufter Software vorkommen, sind 5 und 6.** Sie klingen weniger exotisch als die anderen und werden übersehen: Eine Funktion, die Kundengespräche oder Bewerbungsgespräche nach Stimmung auswertet, ist Emotionserkennung – und am Arbeitsplatz verboten, nicht reguliert.
 
 **Prüfpunkt:** nicht „wir machen nichts Verbotenes", sondern je Praktik ein festgehaltenes Ergebnis. Ein Treffer beendet die Prüfung: Die Schritte 4 bis 8 sind gegenstandslos, weil das System nicht betrieben werden darf.
 
@@ -29,7 +29,7 @@ Anwendbar seit **2.2.2025**. Alle zehn durchgehen, Ergebnis je Praktik festhalte
 
 ### Anhang I
 
-Systeme, die Sicherheitsbauteil eines Produkts sind, für das bereits eine Konformitätsbewertung nach anderen Unionsvorschriften verlangt wird — Maschinen, Medizinprodukte, Fahrzeuge, Aufzüge und weitere.
+Systeme, die Sicherheitsbauteil eines Produkts sind, für das bereits eine Konformitätsbewertung nach anderen Unionsvorschriften verlangt wird – Maschinen, Medizinprodukte, Fahrzeuge, Aufzüge und weitere.
 
 **Prüffrage:** Ist unser System Teil eines Produkts mit CE-Konformitätsbewertung? Bei Ja läuft die KI-Prüfung in dem bestehenden Verfahren mit, und Anwendbarkeit ab **2.8.2028**.
 
@@ -62,11 +62,11 @@ Ein System in einem Anhang-III-Bereich ist **nicht** hochriskant, wenn es nur
 **Zwei Prüfpunkte, die beide gebraucht werden:**
 
 1. **Ist die Bewertung dokumentiert?** Die Verordnung verlangt sie, nicht eine Selbsteinschätzung. Ein Haken bei „Ausnahme greift" ohne Bewertung ist kein erfüllter Punkt.
-2. **Wird profiliert?** Wird Profiling natürlicher Personen vorgenommen, greift die Ausnahme **nicht** — unabhängig von allen vier Spiegelstrichen. Eigener Prüfpunkt, eigene Zeile.
+2. **Wird profiliert?** Wird Profiling natürlicher Personen vorgenommen, greift die Ausnahme **nicht** – unabhängig von allen vier Spiegelstrichen. Eigener Prüfpunkt, eigene Zeile.
 
 **Die inhaltlich schwierige Frage** steckt im dritten Spiegelstrich: „ohne die menschliche Bewertung zu ersetzen". Wenn ein Vorschlag in 98 von 100 Fällen übernommen wird, ersetzt er sie praktisch. Deshalb gehört die Übernahmequote in die Prüfung.
 
-## Schritt 5: Art. 50 — Transparenz
+## Schritt 5: Art. 50 – Transparenz
 
 Anwendbar seit **2.8.2026**. Läuft **unabhängig** vom Ergebnis aus Schritt 4.
 

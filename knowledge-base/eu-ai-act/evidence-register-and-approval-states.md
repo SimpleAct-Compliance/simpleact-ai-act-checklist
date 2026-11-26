@@ -13,12 +13,12 @@ Ein Nachweis ist nicht entweder vorhanden oder nicht vorhanden. Er hat einen Zus
 
 ### Der Sprung, der fehlt
 
-Von **erbracht** zu **geprüft**. In vielen Registern gibt es diesen Zustand nicht: Ein Nachweis wird hochgeladen und gilt damit als erledigt. Dann steht im Register ein Dokument, das niemand gelesen hat — und in der Prüfung wird genau dieses eine gelesen.
+Von **erbracht** zu **geprüft**. In vielen Registern gibt es diesen Zustand nicht: Ein Nachweis wird hochgeladen und gilt damit als erledigt. Dann steht im Register ein Dokument, das niemand gelesen hat – und in der Prüfung wird genau dieses eine gelesen.
 
 Was beim Übergang tatsächlich geprüft wird:
 
 - Bezieht sich der Nachweis auf die **Version**, die läuft?
-- Belegt er, was er belegen soll — oder etwas Ähnliches?
+- Belegt er, was er belegen soll – oder etwas Ähnliches?
 - Ist er vollständig, oder fehlt die zweite Seite?
 - Ist er **auffindbar**, auch für jemanden, der nicht dabei war?
 

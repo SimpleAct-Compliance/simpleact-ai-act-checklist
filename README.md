@@ -1,6 +1,6 @@
 # Prüfliste EU AI Act
 
-**Ein Haken ist kein Nachweis.** Eine Prüfliste taugt nur, wenn zu jedem Punkt feststeht, *woran* man erkennt, dass er erfüllt ist, und *wer* das festgestellt hat. Dieses Repository beschreibt die Prüfung als Abfolge mit Mindeststandard — nicht als Liste zum Abhaken.
+**Ein Haken ist kein Nachweis.** Eine Prüfliste taugt nur, wenn zu jedem Punkt feststeht, *woran* man erkennt, dass er erfüllt ist, und *wer* das festgestellt hat. Dieses Repository beschreibt die Prüfung als Abfolge mit Mindeststandard – nicht als Liste zum Abhaken.
 
 *The review layer: obligations per risk class in the order they have to be established, with a minimum standard for what counts as checked.*
 
@@ -23,7 +23,7 @@ Eine Prüfung hat eine Ordnung, und sie wird häufig umgekehrt begangen:
 
 ```
   1 Gegenstand abgrenzen    (welcher Einsatzzweck, nicht welches Werkzeug)
-  2 Rolle bestimmen         (Anbieter oder Betreiber — Art. 25 prüfen)
+  2 Rolle bestimmen         (Anbieter oder Betreiber – Art. 25 prüfen)
   3 Art. 5 prüfen           (ein Treffer beendet alles)
   4 Klasse bestimmen        (Anhang I, Anhang III, Art. 6 Abs. 3)
   5 Art. 50 prüfen          (unabhängig von Schritt 4)
@@ -32,14 +32,14 @@ Eine Prüfung hat eine Ordnung, und sie wird häufig umgekehrt begangen:
   8 Fortschreibung          (Auslöser, Turnus, Protokoll)
 ```
 
-Wer bei Schritt 6 anfängt — weil die Pflichten die eigentliche Arbeit sind — weist Pflichten zu, deren Grundlage nicht steht. Ausführlich: [checklist-sequence.md](./knowledge-base/eu-ai-act/checklist-sequence.md)
+Wer bei Schritt 6 anfängt – weil die Pflichten die eigentliche Arbeit sind – weist Pflichten zu, deren Grundlage nicht steht. Ausführlich: [checklist-sequence.md](./knowledge-base/eu-ai-act/checklist-sequence.md)
 
 ## Zwei Fristen, die verwechselt werden
 
 Nach dem **Digital Omnibus** (Verordnung (EU) 2026/1744, in Kraft seit 27.7.2026):
 
-- **Art. 50 Transparenz: seit 2.8.2026 anwendbar** — nicht verschoben
-- **Anhang III Hochrisiko: erst ab 2.12.2027** — um 16 Monate verschoben
+- **Art. 50 Transparenz: seit 2.8.2026 anwendbar** – nicht verschoben
+- **Anhang III Hochrisiko: erst ab 2.12.2027** – um 16 Monate verschoben
 
 Für eine Prüfliste heißt das: Die Art.-50-Punkte sind heute fällig, die Anhang-III-Punkte sind Vorarbeit. Wer beides gleich behandelt, prüft entweder zu viel oder das Falsche. Vollständige Fristen in [overview.md](./knowledge-base/eu-ai-act/overview.md).
 
@@ -80,10 +80,10 @@ Maschinenlesbar: [framework/simpleact-framework.json](./framework/simpleact-fram
 
 ## Davor und danach
 
-- vorher: [KI-Inventar](https://github.com/SimpleAct-Compliance/simpleact-ai-system-inventory) — ohne Inventar prüft man Stichproben
-- vorher: [Risikoeinstufung](https://github.com/SimpleAct-Compliance/simpleact-ai-risk-classification-eu) — die Klasse bestimmt die Punkte
-- danach: [Dokumentationsvorlage](https://github.com/SimpleAct-Compliance/simpleact-ai-act-documentation-template) — Anhang IV im Einzelnen
-- danach: [Audit-Vorbereitung](https://github.com/SimpleAct-Compliance/simpleact-ai-audit-readiness) — wenn eine Prüfung ansteht
+- vorher: [KI-Inventar](https://github.com/SimpleAct-Compliance/simpleact-ai-system-inventory) – ohne Inventar prüft man Stichproben
+- vorher: [Risikoeinstufung](https://github.com/SimpleAct-Compliance/simpleact-ai-risk-classification-eu) – die Klasse bestimmt die Punkte
+- danach: [Dokumentationsvorlage](https://github.com/SimpleAct-Compliance/simpleact-ai-act-documentation-template) – Anhang IV im Einzelnen
+- danach: [Audit-Vorbereitung](https://github.com/SimpleAct-Compliance/simpleact-ai-audit-readiness) – wenn eine Prüfung ansteht
 
 ## In Software umsetzen
 
@@ -91,4 +91,4 @@ Maschinenlesbar: [framework/simpleact-framework.json](./framework/simpleact-fram
 
 ## Stand und Lizenz
 
-Zuletzt aktualisiert: 2026-10-03 · MIT — frei nutzbar, auch kommerziell. Keine Rechtsberatung.
+Zuletzt aktualisiert: 2026-11-26 · MIT – frei nutzbar, auch kommerziell. Keine Rechtsberatung.

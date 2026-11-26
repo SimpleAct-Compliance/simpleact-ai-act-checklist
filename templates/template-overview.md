@@ -11,11 +11,11 @@ Die Turnusprüfung prüft nicht alles noch einmal. Das ist Absicht: Eine verkür
 
 ## Was beide gemeinsam haben
 
-**Der Mindeststandard.** Ein Punkt gilt nur als erfüllt, wenn Gegenstand, Feststellung, Nachweis, Person und Datum vorliegen — und die feststellende Person nicht die umsetzende ist. Alles andere ist ein Gefühl mit Haken. Siehe [Mindeststandard](../knowledge-base/eu-ai-act/minimum-review-standard.md).
+**Der Mindeststandard.** Ein Punkt gilt nur als erfüllt, wenn Gegenstand, Feststellung, Nachweis, Person und Datum vorliegen – und die feststellende Person nicht die umsetzende ist. Alles andere ist ein Gefühl mit Haken. Siehe [Mindeststandard](../knowledge-base/eu-ai-act/minimum-review-standard.md).
 
 **Vier Ergebnisse je Punkt**, nicht zwei: erfüllt · nicht erfüllt · nicht anwendbar (mit Begründung) · nicht bewertet (mit Person und Termin). Die letzten beiden werden unterschätzt. „Nicht anwendbar" ohne Begründung fällt in einer Prüfung auf; „nicht bewertet" mit Termin ist ein vollwertiges Zwischenergebnis.
 
-**Befunde als eigentliche Ausgabe.** Eine Prüfung ohne Befunde ist in den meisten Organisationen kein Zeichen von Reife, sondern von Nachsicht. Die Befundtabelle mit Person und Termin ist das, was aus der Prüfung hervorgeht — nicht die ausgefüllte Liste.
+**Befunde als eigentliche Ausgabe.** Eine Prüfung ohne Befunde ist in den meisten Organisationen kein Zeichen von Reife, sondern von Nachsicht. Die Befundtabelle mit Person und Termin ist das, was aus der Prüfung hervorgeht – nicht die ausgefüllte Liste.
 
 ## Was eine Prüfung voraussetzt
 
@@ -24,7 +24,7 @@ Ein Inventar und zwei Personen. Ohne Inventar wird geprüft, was auf dem Tisch l
 ## Reihenfolge beim ersten Mal
 
 1. **Mindeststandard** lesen. Ohne ihn werden die Listen zu Haken.
-2. **Freigabeprüfung** für ein System durchführen, das schon läuft — als Bestandsaufnahme.
+2. **Freigabeprüfung** für ein System durchführen, das schon läuft – als Bestandsaufnahme.
 3. Die Befunde ernst nehmen. Beim ersten Durchlauf sind es viele; das ist normal und der Zweck der Übung.
 4. **Turnusprüfung** terminieren, bevor die erste Freigabeprüfung abgeschlossen ist. Danach ist die Energie verbraucht.
 

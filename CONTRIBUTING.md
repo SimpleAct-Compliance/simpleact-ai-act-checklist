@@ -4,11 +4,11 @@ Dieses Repository beschreibt ein Prüfverfahren, kein Produkt. Es lebt davon, da
 
 ## Besonders willkommen
 
-- **Prüfpunkte, die sich als nutzlos erwiesen haben** — abgehakt und trotzdem nichts gezeigt
+- **Prüfpunkte, die sich als nutzlos erwiesen haben** – abgehakt und trotzdem nichts gezeigt
 - **Punkte, die gefehlt haben**, als eine Behörde oder ein Kunde gefragt hat
-- **Formulierungen, die Absichten durchlassen** — wenn ein Punkt sich mit „wird umgesetzt" erfüllen lässt, ist er falsch geschnitten
+- **Formulierungen, die Absichten durchlassen** – wenn ein Punkt sich mit „wird umgesetzt" erfüllen lässt, ist er falsch geschnitten
 - **Erfahrungen mit der Rollentrennung** in kleinen Organisationen
-- **Korrekturen an Rechtsbezügen** — mit Fundstelle; Artikel- und Anhangnummern sind hier das Wichtigste
+- **Korrekturen an Rechtsbezügen** – mit Fundstelle; Artikel- und Anhangnummern sind hier das Wichtigste
 - **Übersetzungen** einzelner Dokumente
 
 Am nützlichsten sind Rückmeldungen aus echten Prüfungen: wonach gefragt wurde, und welcher sorgfältig geführte Nachweis niemanden interessiert hat.
@@ -37,4 +37,4 @@ Beiträge stehen unter der MIT-Lizenz dieses Repositories. Inhalte hier sind kei
 
 ## Kodierung
 
-Alle Dateien sind UTF-8. Das klingt selbstverständlich, war es in diesem Repository aber eine Weile nicht — deutsche Umlaute erschienen auf GitHub als Ersatzzeichen. Wer unter Windows arbeitet, prüft das vor dem Commit.
+Alle Dateien sind UTF-8. Das klingt selbstverständlich, war es in diesem Repository aber eine Weile nicht – deutsche Umlaute erschienen auf GitHub als Ersatzzeichen. Wer unter Windows arbeitet, prüft das vor dem Commit.

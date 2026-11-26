@@ -18,7 +18,7 @@ Ohne Register weiß niemand, **wie viele** Einsatzzwecke zu prüfen wären. Dann
 | direkter Kontakt, erzeugte Inhalte | 5 Art. 50 |
 | Modell und Version | 7 Nachweise, 8 Fortschreibung |
 
-Fehlt eine Zeile, kann der zugehörige Schritt nicht festgestellt, sondern nur geschätzt werden — und eine Schätzung erfüllt den [Mindeststandard](./minimum-review-standard.md) nicht.
+Fehlt eine Zeile, kann der zugehörige Schritt nicht festgestellt, sondern nur geschätzt werden – und eine Schätzung erfüllt den [Mindeststandard](./minimum-review-standard.md) nicht.
 
 Dazu: [KI-Inventar](https://github.com/SimpleAct-Compliance/simpleact-ai-system-inventory)
 
@@ -32,13 +32,13 @@ Der [Mindeststandard](./minimum-review-standard.md) verlangt, dass die feststell
 | **Prüfer** | sieht inhaltlich nach, setzt „geprüft" |
 | **Freigebender** | bestätigt mit Versionsbezug, setzt „freigegeben" |
 
-In kleinen Organisationen ist die Trennung nicht immer möglich. Dann gilt die abgeschwächte Form **ausdrücklich dokumentiert**: Die Umsetzende prüft, eine zweite Person sieht die Prüfung nach. Das ist weniger wert als eine echte Trennung und mehr als nichts — was nicht geht, ist die Trennung zu behaupten.
+In kleinen Organisationen ist die Trennung nicht immer möglich. Dann gilt die abgeschwächte Form **ausdrücklich dokumentiert**: Die Umsetzende prüft, eine zweite Person sieht die Prüfung nach. Das ist weniger wert als eine echte Trennung und mehr als nichts – was nicht geht, ist die Trennung zu behaupten.
 
 ## Was eine Prüfung hinterlassen muss
 
 Nicht die ausgefüllte Liste. Vier Dinge:
 
-1. **Befunde** mit Person und Termin — die eigentliche Ausgabe einer Prüfung
+1. **Befunde** mit Person und Termin – die eigentliche Ausgabe einer Prüfung
 2. **Nachweise** je Pflicht, mit Zustand
 3. **Auslöser**, die diese Prüfung ungültig machen
 4. **Prüfprotokoll** mit Datum, Prüfer und Freigebendem

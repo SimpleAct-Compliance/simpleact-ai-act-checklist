@@ -6,11 +6,11 @@ Acht Schritte. Jeder setzt den vorigen voraus, und jeder hat einen Punkt, an dem
 
 ## 1 Gegenstand abgrenzen
 
-**Was festzustellen ist:** Welcher **Einsatzzweck** wird geprüft — ein Satz mit einem Verb.
+**Was festzustellen ist:** Welcher **Einsatzzweck** wird geprüft – ein Satz mit einem Verb.
 
 **Setzt voraus:** einen Inventareintrag.
 
-**Wo es kippt:** Es wird ein Werkzeug geprüft. „Prüfung des Sprachmodells" deckt in der Praxis fünf Verwendungen ab, von denen eine in Anhang III fallen kann. Das Ergebnis muss sich dann an der riskantesten orientieren — oder es ist falsch.
+**Wo es kippt:** Es wird ein Werkzeug geprüft. „Prüfung des Sprachmodells" deckt in der Praxis fünf Verwendungen ab, von denen eine in Anhang III fallen kann. Das Ergebnis muss sich dann an der riskantesten orientieren – oder es ist falsch.
 
 **Woran man es erkennt:** Wenn der Gegenstand ohne Verb beschrieben ist, ist er nicht abgegrenzt.
 
@@ -20,7 +20,7 @@ Acht Schritte. Jeder setzt den vorigen voraus, und jeder hat einen Punkt, an dem
 
 **Setzt voraus:** Schritt 1, weil die Rolle am Einsatzzweck hängt, nicht am Vertrag.
 
-**Wo es kippt:** „Wir haben es gekauft, also sind wir Betreiber." Das ist in drei von vier Art.-25-Fällen richtig und im vierten falsch — und der vierte ist der häufigste: ein allgemeines Werkzeug, eingesetzt in einem Anhang-III-Bereich.
+**Wo es kippt:** „Wir haben es gekauft, also sind wir Betreiber." Das ist in drei von vier Art.-25-Fällen richtig und im vierten falsch – und der vierte ist der häufigste: ein allgemeines Werkzeug, eingesetzt in einem Anhang-III-Bereich.
 
 **Die Frage, die hier gestellt werden muss:** Berührt die Ausgabe Beschäftigung, Bildung, Kreditwürdigkeit, Strafverfolgung, Migration, Justiz, wesentliche Dienstleistungen oder kritische Infrastruktur?
 
@@ -40,17 +40,17 @@ Acht Schritte. Jeder setzt den vorigen voraus, und jeder hat einen Punkt, an dem
 
 **Setzt voraus:** Betroffenenkreis, Wirkung der Ausgabe, Grad der Aufsicht.
 
-**Wo es kippt:** Zwei Stellen. Erstens wird Art. 6 Abs. 3 als Freibrief gelesen — die Verordnung verlangt eine **dokumentierte Bewertung**, nicht eine Selbsteinschätzung. Zweitens wird die Rückausnahme übersehen: Wird profiliert, trägt die Ausnahme **nicht**, unabhängig von allen anderen Kriterien.
+**Wo es kippt:** Zwei Stellen. Erstens wird Art. 6 Abs. 3 als Freibrief gelesen – die Verordnung verlangt eine **dokumentierte Bewertung**, nicht eine Selbsteinschätzung. Zweitens wird die Rückausnahme übersehen: Wird profiliert, trägt die Ausnahme **nicht**, unabhängig von allen anderen Kriterien.
 
 **Was in den Prüfpunkt gehört:** nicht „Art. 6 Abs. 3 trifft zu", sondern die Bewertung selbst, mit der Profiling-Frage als eigener Zeile.
 
 ## 5 Art. 50 prüfen
 
-**Was festzustellen ist:** Greift eine Transparenzpflicht — Chatbot, erzeugte Inhalte, Emotionserkennung, Deepfake?
+**Was festzustellen ist:** Greift eine Transparenzpflicht – Chatbot, erzeugte Inhalte, Emotionserkennung, Deepfake?
 
 **Setzt voraus:** nichts aus Schritt 4.
 
-**Wo es kippt:** Dieser Schritt wird übersprungen, wenn Schritt 4 „minimal" ergeben hat. Art. 50 ist keine niedrigere Stufe, sondern eine **zusätzliche Ebene**. Und sie ist **seit 2.8.2026 anwendbar**, während Anhang III erst ab 2.12.2027 greift — die Art.-50-Punkte sind heute fällig.
+**Wo es kippt:** Dieser Schritt wird übersprungen, wenn Schritt 4 „minimal" ergeben hat. Art. 50 ist keine niedrigere Stufe, sondern eine **zusätzliche Ebene**. Und sie ist **seit 2.8.2026 anwendbar**, während Anhang III erst ab 2.12.2027 greift – die Art.-50-Punkte sind heute fällig.
 
 **Der Prüfpunkt lautet nicht „Hinweis vorhanden", sondern:** Ist der Hinweis im laufenden System sichtbar, vor der ersten Eingabe, und gibt es einen Nachweis mit Datum **und Produktversion**?
 
@@ -60,7 +60,7 @@ Acht Schritte. Jeder setzt den vorigen voraus, und jeder hat einen Punkt, an dem
 
 **Setzt voraus:** Schritte 2 bis 5. Die Rolle entscheidet mit: Anbieter- und Betreiberpflichten unterscheiden sich erheblich.
 
-**Wo es kippt:** Pflichten werden einer Abteilung zugewiesen. Eine Pflicht ohne Person ist nicht zugewiesen. Und: Es wird nicht geprüft, ob die Person die Zeit hat — eine Zuständigkeitstabelle, in der eine Person achtzehnmal steht, dokumentiert Überlast.
+**Wo es kippt:** Pflichten werden einer Abteilung zugewiesen. Eine Pflicht ohne Person ist nicht zugewiesen. Und: Es wird nicht geprüft, ob die Person die Zeit hat – eine Zuständigkeitstabelle, in der eine Person achtzehnmal steht, dokumentiert Überlast.
 
 ## 7 Nachweise
 

@@ -6,7 +6,7 @@ Nur die Begriffe, die in einer Prüfung über Erfüllung oder Befund entscheiden
 
 Die Verwendung, für die ein System **vom Anbieter** vorgesehen ist, einschließlich des Nutzungskontexts.
 
-**Der Prüfpunkt:** Liegt die eigene Verwendung innerhalb der Zweckbestimmung? Beide Angaben gehören getrennt in die Prüfung — die des Anbieters und die eigene. Weichen sie ab, ist der nächste Prüfpunkt Art. 25.
+**Der Prüfpunkt:** Liegt die eigene Verwendung innerhalb der Zweckbestimmung? Beide Angaben gehören getrennt in die Prüfung – die des Anbieters und die eigene. Weichen sie ab, ist der nächste Prüfpunkt Art. 25.
 
 **Woran man die Abweichung erkennt:** Die Betriebsanleitung beschreibt etwas anderes als das, was der Fachbereich tatsächlich tut. Das ist häufiger, als es klingt, weil die Anleitung meist niemand liest.
 
@@ -31,19 +31,19 @@ Die Möglichkeit, eine Ausgabe zu verstehen, zu übergehen und das System nötig
 | In welcher Zeit? | prüft etwa 20 von 300 Fällen am Tag |
 | **Wie oft tatsächlich geändert?** | 4 im letzten Monat |
 
-Die letzte Zeile ist die Prüfgröße. Fällt sie gegen Null, ist die Aufsicht formal geworden — und zwar ohne dass jemand eine Entscheidung getroffen hätte. Das ist ein Befund, kein Vorwurf.
+Die letzte Zeile ist die Prüfgröße. Fällt sie gegen Null, ist die Aufsicht formal geworden – und zwar ohne dass jemand eine Entscheidung getroffen hätte. Das ist ein Befund, kein Vorwurf.
 
 ## Wesentliche Änderung (Art. 3 Nr. 23)
 
 Eine Änderung nach dem Inverkehrbringen, die die Konformität oder die Zweckbestimmung berührt und die der Anbieter nicht vorab bewertet hat.
 
-**Der Prüfpunkt:** Gibt es im Änderungsprozess einen Punkt, an dem jemand diese Frage stellt? Wenn nicht, wird die Antwort nie gegeben — und wer wesentlich ändert, kann zum Anbieter werden.
+**Der Prüfpunkt:** Gibt es im Änderungsprozess einen Punkt, an dem jemand diese Frage stellt? Wenn nicht, wird die Antwort nie gegeben – und wer wesentlich ändert, kann zum Anbieter werden.
 
 **Wo der Punkt sitzen muss:** im Freigabeschritt, nicht im Jahresaudit.
 
 ## Profiling
 
-Automatisierte Verarbeitung personenbezogener Daten zur Bewertung persönlicher Aspekte — Arbeitsleistung, wirtschaftliche Lage, Gesundheit, Vorlieben, Verhalten, Aufenthaltsort.
+Automatisierte Verarbeitung personenbezogener Daten zur Bewertung persönlicher Aspekte – Arbeitsleistung, wirtschaftliche Lage, Gesundheit, Vorlieben, Verhalten, Aufenthaltsort.
 
 **Warum es ein eigener Prüfpunkt ist:** Wird profiliert, greift die Ausnahme nach **Art. 6 Abs. 3 nicht**, unabhängig von allen anderen Kriterien. Das ist die Rückausnahme, die am häufigsten übersehen wird, weil sie nicht in der Aufzählung der Ausnahmetatbestände steht, sondern danach.
 
@@ -53,13 +53,13 @@ Kein Begriff der Verordnung, aber der, an dem Prüfungen entschieden werden. Vie
 
 ## Geprüft
 
-Auch kein Rechtsbegriff, und in diesem Repository bewusst eng gefasst: Ein Punkt gilt als geprüft, wenn Gegenstand, Feststellung, Nachweis, Person und Datum vorliegen — und die feststellende Person nicht die umsetzende ist.
+Auch kein Rechtsbegriff, und in diesem Repository bewusst eng gefasst: Ein Punkt gilt als geprüft, wenn Gegenstand, Feststellung, Nachweis, Person und Datum vorliegen – und die feststellende Person nicht die umsetzende ist.
 
 Ausführlich: [minimum-review-standard.md](./minimum-review-standard.md)
 
 ## Nicht anwendbar
 
-Ein zulässiges Ergebnis, das eine **Begründung** braucht. Ohne Begründung ist es der bequemste Weg, einen Punkt loszuwerden, und fällt in einer Prüfung sofort auf — besonders dann, wenn mehrere Punkte in Folge so markiert sind.
+Ein zulässiges Ergebnis, das eine **Begründung** braucht. Ohne Begründung ist es der bequemste Weg, einen Punkt loszuwerden, und fällt in einer Prüfung sofort auf – besonders dann, wenn mehrere Punkte in Folge so markiert sind.
 
 ## Weiter
 

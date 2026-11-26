@@ -45,7 +45,7 @@ Das Governance-Playbook beantwortet die Frage, die der [Mindeststandard](../know
 
 ## Datenschutzseite
 
-Die Datenschutzpunkte sind in dieser Prüfliste **enthalten** und nicht nachgelagert — in der Praxis prüfen Datenschutzaufsichten seit Jahren, KI-Marktüberwachung ist neu.
+Die Datenschutzpunkte sind in dieser Prüfliste **enthalten** und nicht nachgelagert – in der Praxis prüfen Datenschutzaufsichten seit Jahren, KI-Marktüberwachung ist neu.
 
 | Repository | Für |
 |---|---|
@@ -55,6 +55,6 @@ Die Datenschutzpunkte sind in dieser Prüfliste **enthalten** und nicht nachgela
 
 ## Tarifgenaue Anbieterangaben
 
-Für die Prüfpunkte zu Trainingsnutzung, Verarbeitungsort und Unterauftragsverarbeitern: ein öffentliches Register mit tarifgenauen Angaben, jede mit Quelle und Prüfdatum — **[actcomp.de](https://actcomp.de)**
+Für die Prüfpunkte zu Trainingsnutzung, Verarbeitungsort und Unterauftragsverarbeitern: ein öffentliches Register mit tarifgenauen Angaben, jede mit Quelle und Prüfdatum – **[actcomp.de](https://actcomp.de)**
 
 Das erspart die Recherche, nicht die Feststellung: Der Nachweis bleibt die Fundstelle in den eigenen Vertragsunterlagen.

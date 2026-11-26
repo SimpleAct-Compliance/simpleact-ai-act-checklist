@@ -1,12 +1,12 @@
 # Prüfliste über die Prüfung
 
-Nicht die Prüfliste für ein KI-System — die liegt in [templates](./templates/template-overview.md). Diese hier prüft das **Prüfverfahren selbst**: Taugt es, oder erzeugt es Haken?
+Nicht die Prüfliste für ein KI-System – die liegt in [templates](./templates/template-overview.md). Diese hier prüft das **Prüfverfahren selbst**: Taugt es, oder erzeugt es Haken?
 
 Ein Nein ist ein Befund. Es gehört mit Person und Termin in die Tabelle am Ende.
 
 ## Voraussetzungen
 
-- [ ] Ein **Inventar** existiert, damit der Nenner bekannt ist — wie viele Einsatzzwecke zu prüfen wären
+- [ ] Ein **Inventar** existiert, damit der Nenner bekannt ist – wie viele Einsatzzwecke zu prüfen wären
 - [ ] Je Einsatzzweck ist festgelegt, **ob und wann** er geprüft wird
 - [ ] Es gibt zwei getrennte Rollen: **umsetzen** und **feststellen**
 - [ ] Wo die Trennung nicht möglich ist, ist die abgeschwächte Form **dokumentiert**, nicht behauptet
@@ -51,7 +51,7 @@ Ein Nein ist ein Befund. Es gehört mit Person und Termin in die Tabelle am Ende
 ## Befunde
 
 - [ ] Befunde haben eine **Person** (keinen Abteilungsnamen) und einen **Termin**
-- [ ] Festgehalten ist, welche Befunde die **Freigabe sperren** — und bei den übrigen, warum nicht
+- [ ] Festgehalten ist, welche Befunde die **Freigabe sperren** – und bei den übrigen, warum nicht
 - [ ] Freigaben mit offenen Befunden sind als solche erkennbar
 - [ ] Befunde, die **mehrfach verschoben** wurden, werden sichtbar gemacht und eskaliert
 
@@ -61,14 +61,14 @@ Der letzte Punkt fehlt fast überall. Ein dreimal verschobener Befund ist keine 
 
 - [ ] Je Prüfung sind **Auslöser** eingetragen, die sie ungültig machen
 - [ ] Eine **ereignisbezogene** Prüfung ist vorgesehen, nicht nur ein Turnus
-- [ ] Ein **Testsatz** läuft, und die Zahl der Durchläufe wird festgehalten — nicht nur, dass einer eingerichtet ist
+- [ ] Ein **Testsatz** läuft, und die Zahl der Durchläufe wird festgehalten – nicht nur, dass einer eingerichtet ist
 - [ ] Das Protokoll hat die Spalte **bekannt geworden durch**
 - [ ] Frühere Prüfungen bleiben erhalten
 - [ ] Bei der Turnusprüfung wird gefragt, ob ein Auslöser eingetreten ist, **der nicht gemeldet wurde**
 
 ## Verzahnung
 
-- [ ] Die Datenschutzpunkte sind enthalten, nicht nachgelagert — Art. 30, 6, 28, 35, und Art. 22 bei Entscheidungen ohne menschliche Beteiligung
+- [ ] Die Datenschutzpunkte sind enthalten, nicht nachgelagert – Art. 30, 6, 28, 35, und Art. 22 bei Entscheidungen ohne menschliche Beteiligung
 - [ ] Bei Hochrisiko wird die **Grundrechte-Folgenabschätzung** nach Art. 27 AI Act geprüft, getrennt von der DSFA
 - [ ] Bei GPAI-Nutzung wird geprüft, ob der **Anbieter** seine Pflichten erfüllt und die Unterlagen liefert
 - [ ] Ein fehlender Nachweis des Anbieters wird als **Befund gegen den Anbieter** geführt und geht in die Beschaffung

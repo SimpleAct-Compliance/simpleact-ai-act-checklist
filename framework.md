@@ -32,7 +32,7 @@ Ausführlich mit den Stellen, an denen Prüfungen kippen: [checklist-sequence.md
 | **nicht anwendbar** | mit Begründung |
 | **nicht bewertet** | mit Person und Termin |
 
-Die letzten beiden sind keine Ausweichmöglichkeiten, sondern ehrliche Ergebnisse. „Nicht bewertet" mit Termin ist besser als ein geratenes „erfüllt" — ein falscher Haken zieht die anderen in Zweifel.
+Die letzten beiden sind keine Ausweichmöglichkeiten, sondern ehrliche Ergebnisse. „Nicht bewertet" mit Termin ist besser als ein geratenes „erfüllt" – ein falscher Haken zieht die anderen in Zweifel.
 
 ## Vier Zustände je Nachweis
 
